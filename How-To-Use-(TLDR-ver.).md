@@ -44,6 +44,6 @@ will directly change the default value of those asset.
 
 > Note: Each _**Item Attribute Data Asset**_ is designed only to use it with a single item data entry
 
-# Extendsive Details
+# Extensive Details
 
 - [Utilising item data with Blueprint and C++](https://github.com/Enderderder/ModularItemSystem/wiki/Utilising-the-Data-(Blueprint-&-C--))
