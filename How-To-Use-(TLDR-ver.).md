@@ -43,3 +43,7 @@ will directly change the default value of those asset.
   ![ItemDetail_ItemAttribute](https://user-images.githubusercontent.com/39473746/93780517-604c9f80-fc7c-11ea-84c3-2994c70f080b.png)
 
 > Note: Each _**Item Attribute Data Asset**_ is designed only to use it with a single item data entry
+
+# Extendsive Details
+
+- [Utilising item data with Blueprint and C++](https://github.com/Enderderder/ModularItemSystem/wiki/Utilising-the-Data-(Blueprint-&-C--))
