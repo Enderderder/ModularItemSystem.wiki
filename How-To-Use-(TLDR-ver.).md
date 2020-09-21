@@ -46,4 +46,4 @@ will directly change the default value of those asset.
 
 # Extensive Details
 
-- [Utilising item data with Blueprint and C++](https://github.com/Enderderder/ModularItemSystem/wiki/Utilising-the-Data-(Blueprint-&-C--))
+- [Utilising item data with Blueprint and C++](https://github.com/Enderderder/ModularItemSystem/wiki/Utilising-Item-Data-(Blueprint-&-Cpp))
