@@ -17,4 +17,5 @@ In order to use this plugin. A `DataTable` with `ModularItemData` as row struct 
 
 #### Item data table editor
 * To open the editor, simply click the button in the level editor toolbar
+![Item editor window button](https://imgur.com/I5UAHbB)
 * Select the data table you just created in the setting to start edit items
