@@ -1,10 +1,8 @@
-This is a tldr how to page
+> This is a tldr how to page
 
 ### Table of Content
 - [Setup](#setup)
-- [Item Data Table Editor](#itemdatatableeditor)
-
-
+- [Item Data Table Editor](#item-data-table-editor)
 
 # Setup
 ## To enable the plugin
