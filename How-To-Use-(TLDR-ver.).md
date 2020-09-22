@@ -61,6 +61,9 @@ will directly change the default value of those asset.
 
   ![OneAttributeTypeWithMultipleAttributes](https://user-images.githubusercontent.com/39473746/93849652-afd4af00-fd00-11ea-8ed5-0967663bdfc4.png)
 
+* For more information on how to name and customize these attributes.
+  [Item Attribute Details](https://github.com/Enderderder/ModularItemSystem/wiki/Item-Attribute-Details)
+
 # Extensive Details
 
 - [Utilising item data with Blueprint and C++](https://github.com/Enderderder/ModularItemSystem/wiki/Utilising-Item-Data-(Blueprint-&-Cpp))
