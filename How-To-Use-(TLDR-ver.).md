@@ -1,7 +1,8 @@
 ### Table of Content
 - [Setup](#setup)
 - [Item Data Table Editor](#item-data-table-editor)
-- [Item Datas](#item-datas) 
+- [Item Datas](#item-datas)
+- [Extensive Details](#extensive-details)
 
 # Setup
 ## To enable the plugin
