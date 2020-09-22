@@ -1,0 +1,1 @@
+This is a page about details and notes on how to create item attributes.
